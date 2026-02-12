@@ -1,113 +1,114 @@
-# NutriClass: Food Classification Using Nutritional Data
+# 🍽️ NutriClass: Food Classification Using Nutritional Data
 
 ## 📌 Project Overview
-NutriClass is a machine learning project that classifies food items into different categories using their nutritional values such as calories, protein, carbohydrates, fats, and sugar.  
-The goal is to build and compare multiple ML models and select the best-performing one for food classification.
+
+NutriClass is a machine learning project that classifies food items based on their nutritional attributes.  
+Using features such as calories, protein, carbohydrates, fat, sugar, and more, the system predicts the **Food Name** using supervised learning algorithms.
+
+This project demonstrates end-to-end machine learning development including:
+
+- Data preprocessing
+- Feature engineering
+- Model training and comparison
+- Model evaluation
+- Model deployment via script-based prediction
 
 ---
 
-## 🎯 Problem Statement
-With increasing dietary awareness, classifying food based on nutritional attributes is very useful.  
-This project builds a multi-class classification system that automatically predicts the food category using tabular nutrition data.
+## 📊 Dataset Features
+
+The dataset includes the following features:
+
+- Calories
+- Protein
+- Fat
+- Carbs
+- Sugar
+- Fiber
+- Sodium
+- Cholesterol
+- Glycemic Index
+- Water Content
+- Serving Size
+- Meal Type
+- Preparation Method
+- Is Vegan
+- Is Gluten Free
+
+Target Variable:
+- **Food_Name (10 classes)**
 
 ---
 
-## 🧠 Business Use Cases
-- Smart diet recommendation systems  
-- Health monitoring and diet planning tools  
-- Food logging and calorie tracking apps  
-- Grocery and meal planning applications  
-- Educational platforms for nutrition learning  
+## 🤖 Models Evaluated
+
+The following models were trained and compared:
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- K-Nearest Neighbors (KNN)
+- Support Vector Machine (SVM)
+- Gradient Boosting
+
+### 🏆 Best Model:
+**Support Vector Machine (SVM)**  
+Accuracy: ~99%
 
 ---
 
-## 🗂️ Dataset
-- **Type:** Tabular dataset  
-- **Features:**  
-  - Calories  
-  - Protein  
-  - Carbohydrates  
-  - Fat  
-  - Sugar  
-- **Target Variable:** Food Category  
-
----
-
-## 🛠️ Technologies Used
-- Python  
-- Pandas  
-- NumPy  
-- Matplotlib  
-- Seaborn  
-- Scikit-learn  
-- Jupyter Notebook  
-
----
-
-## ⚙️ Project Workflow
-1. Data loading and understanding  
-2. Exploratory Data Analysis (EDA)  
-3. Data preprocessing and cleaning  
-4. Feature engineering  
-5. Model training  
-6. Model evaluation and comparison  
-7. Visualization of results  
-8. Final model selection  
-
----
-
-## 🤖 Machine Learning Models Used
-- Logistic Regression  
-- Decision Tree Classifier  
-- Random Forest Classifier  
-- K-Nearest Neighbors (KNN)  
-- Support Vector Machine (SVM)  
-- Gradient Boosting / XGBoost  
-
----
-
-## 📊 Evaluation Metrics
-- Accuracy  
-- Precision  
-- Recall  
-- F1-score  
-- Confusion Matrix  
-
----
-
-## 📁 Project Structure
+## 🏗️ Project Structure
 
 NutriClass_Food_Classification/
 │
-├── food_nutrition.csv
-├── NutriClass_Food_Classification.ipynb
-├── NutriClass_Project_Report.docx
+├── data/
+│ └── synthetic_food_dataset_imbalanced.csv
+│
+├── models/
+│ ├── best_model_svm.pkl
+│ ├── label_encoder.pkl
+│ └── feature_columns.pkl
+│
+├── note_books/
+│ └── food_nutrition.ipynb
+│
+├── src/
+│ ├── preprocess.py
+│ ├── train.py
+│ ├── evaluate.py
+│ └── predict.py
+│
+├── requirements.txt
 └── README.md
 
 
 ---
 
-## ▶️ How to Run the Project
-1. Install required libraries  
-2. Open Jupyter Notebook  
-3. Run `NutriClass_Food_Classification.ipynb` cell by cell  
-4. Check evaluation metrics and visualizations  
 
 ---
 
-## ✅ Results
-- Multiple ML models were trained and evaluated  
-- The best-performing model was selected based on accuracy and F1-score  
-- Feature importance and confusion matrix were analyzed  
+## 📈 Results
+
+All models achieved high accuracy (>98%), demonstrating strong separability among food classes based on nutritional features.
+
+SVM achieved the highest performance (~99% accuracy).
 
 ---
 
-## 🧾 Conclusion
-This project demonstrates how machine learning can be applied to food and nutrition data to build an effective classification system.  
-It highlights the importance of data preprocessing, model comparison, and evaluation in ML projects.
+## 🎯 Key Learnings
+
+- Proper problem formulation is critical in ML.
+- Feature scaling improves model convergence.
+- Tree-based and margin-based classifiers perform well on structured data.
+- Saving feature columns prevents prediction-time mismatches.
+- Modular code structure improves reproducibility and maintainability.
 
 ---
 
 ## 👨‍💻 Author
-Mohankumar
+
+Mohan Kumar  
+Machine Learning Project – Food Classification System
+
+---
 
